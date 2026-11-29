@@ -25,8 +25,6 @@
 <a href="./LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/MIT%20License-426653?style=flat-square"></a>
 </p>
 
-<p align="center"><sub>C++ and TensorFlow are additional research-workflow technologies confirmed by the author; the released detector is implemented in Python/PyTorch. MATLAB is associated with the external TreeQSM workflow.</sub></p>
-
 Code accompanying the manuscript:
 
 **Occlusion-Robust Stem Detection in Individual-Tree Terrestrial Laser Scanning Point Clouds Using Graph-Based Deep Learning**
