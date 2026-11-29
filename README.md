@@ -1,4 +1,31 @@
-# Occlusion-Robust Stem Detection in TLS Point Clouds
+<p align="center">
+  <img src="assets/research-dashboard.svg" alt="Occlusion-robust TLS stem detection research dashboard" width="100%">
+</p>
+
+<p align="center">
+<a href="https://www.python.org/"><img alt="Python 3.12" src="https://img.shields.io/badge/Python%203.12-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"></a>
+<a href="https://pytorch.org/"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white"></a>
+<a href="https://pyg.org/"><img alt="PyG" src="https://img.shields.io/badge/PyG-3C2179?style=flat-square&amp;logo=pyg&amp;logoColor=white"></a>
+<a href="https://www.tensorflow.org/"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white"></a>
+<a href="https://isocpp.org/"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white"></a>
+<a href="https://www.mathworks.com/products/matlab.html"><img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-A84B25?style=flat-square"></a>
+<a href="https://github.com/InverseTampere/TreeQSM"><img alt="TreeQSM" src="https://img.shields.io/badge/TreeQSM-28674D?style=flat-square"></a>
+<br>
+<a href="https://numpy.org/"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white"></a>
+<a href="https://scipy.org/"><img alt="SciPy" src="https://img.shields.io/badge/SciPy-3166A6?style=flat-square&amp;logo=scipy&amp;logoColor=white"></a>
+<a href="https://pandas.pydata.org/"><img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white"></a>
+<a href="https://scikit-learn.org/"><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-D88B23?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white"></a>
+<a href="https://matplotlib.org/"><img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-386B89?style=flat-square"></a>
+<a href="https://www.kernel.org/"><img alt="Linux" src="https://img.shields.io/badge/Linux-555555?style=flat-square&amp;logo=linux&amp;logoColor=white"></a>
+<br>
+<a href="https://lumi-supercomputer.eu/"><img alt="LUMI HPC" src="https://img.shields.io/badge/LUMI%20HPC-166D63?style=flat-square"></a>
+<a href="https://csc.fi/en/"><img alt="CSC" src="https://img.shields.io/badge/CSC-165D78?style=flat-square"></a>
+<a href="https://rocm.docs.amd.com/"><img alt="AMD ROCm" src="https://img.shields.io/badge/AMD%20ROCm-B52A2A?style=flat-square&amp;logo=amd&amp;logoColor=white"></a>
+<a href="https://docs.sylabs.io/"><img alt="Singularity" src="https://img.shields.io/badge/Singularity-5865A0?style=flat-square"></a>
+<a href="./LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/MIT%20License-426653?style=flat-square"></a>
+</p>
+
+<p align="center"><sub>C++ and TensorFlow are additional research-workflow technologies confirmed by the author; the released detector is implemented in Python/PyTorch. MATLAB is associated with the external TreeQSM workflow.</sub></p>
 
 Code accompanying the manuscript:
 
