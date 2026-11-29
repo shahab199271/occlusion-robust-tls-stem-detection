@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/research-dashboard.svg" alt="Occlusion-robust TLS stem detection research dashboard" width="100%">
+  <img src="assets/research-dashboard.jpg" alt="Occlusion-robust TLS stem detection research dashboard" width="100%">
 </p>
 
 <p align="center">
